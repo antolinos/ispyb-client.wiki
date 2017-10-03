@@ -1,7 +1,15 @@
-WSDL can be found on /ispyb/ispyb-ws/ispybWS/ToolsForEMWebService?wsdl
+WSDL can be found on **/ispyb/ispyb-ws/ispybWS/ToolsForEMWebService?wsdl**
 
 # Steps
 
+1. addMovie
+***
+
+2. addMotionCorrection
+3. addCFT
+
+
+***
 
 ## addMovie
 
