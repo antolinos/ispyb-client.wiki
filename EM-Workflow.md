@@ -23,6 +23,14 @@ public void addMovie(
 			)
 ```
 
+Fields:
+* proposal: Proposal type and proposal number of the current experiment. For instance: mx415
+* sampleAcronym: Acronym of the sample. 
+* imageDirectory: Directory that will identify the gridSquare as a data collection. 
+* jpeg: full path of a single movie
+* mrc: full path of a single movie
+* jpeg: full path of a single movie
+
 
 ## addMotionCorrection
 
