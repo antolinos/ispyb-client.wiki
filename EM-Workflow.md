@@ -43,7 +43,6 @@ public void addMotionCorrection(
 			@WebParam(name = "jpeg") String jpeg,
 			@WebParam(name = "png") String png,
 			@WebParam(name = "mrc") String mrc,
-			@WebParam(name = "xml") String xml,
 			@WebParam(name = "logFilePath") String logFilePath
 			)
 ```
@@ -54,7 +53,6 @@ Fields:
 * **jpeg**: full path of a single movie
 * **png**: full path of a single movie
 * **mrc**: full path of a single movie
-* **xml**: full path of a single movie
 * **logFilePath**: full path of a single movie
 
 ## addCFT
