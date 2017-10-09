@@ -34,4 +34,51 @@ Fields:
 
 ## addMotionCorrection
 
+### Method Signature
+
+```
+public void addMotionCorrection(
+			@WebParam(name = "proposal") String proposal,
+			@WebParam(name = "imageDirectory") String imageDirectory,
+			@WebParam(name = "jpeg") String jpeg,
+			@WebParam(name = "png") String png,
+			@WebParam(name = "mrc") String mrc,
+			@WebParam(name = "xml") String xml,
+			@WebParam(name = "logFilePath") String logFilePath
+			)
+```
+
+Fields:
+* **proposal**: Proposal type and proposal number of the current experiment. For instance: mx415
+
+* **imageDirectory**: Directory that will identify the gridSquare as a data collection. 
+* **jpeg**: full path of a single movie
+* **png**: full path of a single movie
+* **mrc**: full path of a single movie
+* **xml**: full path of a single movie
+* **logFilePath**: full path of a single movie
+
 ## addCFT
+
+### Method Signature
+
+```
+public void addCTF(
+			@WebParam(name = "proposal") String proposal,
+			@WebParam(name = "imageDirectory") String imageDirectory,
+			@WebParam(name = "jpeg") String jpeg,
+			@WebParam(name = "mrc") String mrc,
+			@WebParam(name = "outputOne") String outputOne,
+			@WebParam(name = "outputTwo") String outputTwo,
+			@WebParam(name = "logFilePath") String logFilePath
+			)
+```
+
+Fields:
+* **proposal**: Proposal type and proposal number of the current experiment. For instance: mx415
+* **imageDirectory**: Directory that will identify the gridSquare as a data collection. 
+* **jpeg**: full path of a single movie
+* **mrc**: full path of a single movie
+* **outputOne**: full path of a single movie
+* **outputTwo**: full path of a single movie
+* **logFilePath**: full path of a single movie
