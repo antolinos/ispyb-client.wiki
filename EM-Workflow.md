@@ -50,7 +50,6 @@ public void addMotionCorrection(
 
 Fields:
 * **proposal**: Proposal type and proposal number of the current experiment. For instance: mx415
-
 * **imageDirectory**: Directory that will identify the gridSquare as a data collection. 
 * **jpeg**: full path of a single movie
 * **png**: full path of a single movie
