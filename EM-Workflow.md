@@ -20,6 +20,11 @@ public void addMovie(
 			@WebParam(name = "jpeg") String jpeg,
 			@WebParam(name = "mrc") String mrc,
 			@WebParam(name = "xml") String xml
+			@WebParam(name = "microscopeVoltage") Float microscopeVoltage
+			@WebParam(name = "sphericalAberration") Float sphericalAberration
+			@WebParam(name = "amplitudeContrast") Float amplitudeContrast
+			@WebParam(name = "magnificationRate") Float magnificationRate
+			@WebParam(name = "pixelSize") Float pixelSize
 			@WebParam(name = "noImages") Integer noImages
 			@WebParam(name = "dosePerImage") Float dosePerImage
 			)
@@ -32,6 +37,10 @@ Fields:
 * **jpeg**: full path of a single movie
 * **mrc**: full path of a single movie
 * **jpeg**: full path of a single movie
+* **microscopeVoltage**: microscope voltage in kV
+* **sphericalAberration**: spherical aberration in mm
+* **amplitudeContrast**: amplitude contrast
+* **magnificationRate**: magnification rate
 * **noImages**: number of frames in a movie
 * **dosePerImage**: dose per image in e/Å²
 
