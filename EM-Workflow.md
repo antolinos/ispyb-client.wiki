@@ -53,9 +53,10 @@ Fields:
 public void addMotionCorrection(
 			@WebParam(name = "proposal") String proposal,
 			@WebParam(name = "imageDirectory") String imageDirectory,
-			@WebParam(name = "jpeg") String jpeg,
-			@WebParam(name = "png") String png,
-			@WebParam(name = "mrc") String mrc,
+			@WebParam(name = "alignedMic") String alignedMic,
+			@WebParam(name = "alignedMic_DW") String alignedMic_DW,
+			@WebParam(name = "thumbnail") String thumbnail,
+			@WebParam(name = "globalShifts") String globalShifts,
 			@WebParam(name = "logFilePath") String logFilePath
 			)
 ```
@@ -63,10 +64,11 @@ public void addMotionCorrection(
 Fields:
 * **proposal**: Proposal type and proposal number of the current experiment. For instance: mx415
 * **imageDirectory**: Directory that will identify the gridSquare as a data collection. 
-* **jpeg**: full path of a single movie
-* **png**: full path of a single movie
-* **mrc**: full path of a single movie
-* **logFilePath**: full path of a single movie
+* **alignedMic**: full path of a MRC file containing micrograph
+* **alignedMic_DW**: full path of a MRC file containing micrograph corrected for dose
+* **thumbnail**: full path of a PNG file containing thumbnail of micrograph
+* **globalShifts**: full path of a PNG file containing plots of global shifts
+* **logFilePath**: full path the log file of motion correction
 
 ## addCTF
 
