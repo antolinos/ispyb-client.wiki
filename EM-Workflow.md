@@ -20,6 +20,8 @@ public void addMovie(
 			@WebParam(name = "jpeg") String jpeg,
 			@WebParam(name = "mrc") String mrc,
 			@WebParam(name = "xml") String xml
+			@WebParam(name = "noImages") Integer noImages
+			@WebParam(name = "dosePerImage") Float dosePerImage
 			)
 ```
 
@@ -30,6 +32,8 @@ Fields:
 * **jpeg**: full path of a single movie
 * **mrc**: full path of a single movie
 * **jpeg**: full path of a single movie
+* **noImages**: number of frames in a movie
+* **dosePerImage**: dose per image in e/Å²
 
 
 ## addMotionCorrection
