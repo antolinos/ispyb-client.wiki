@@ -55,7 +55,7 @@ Fields:
 * **mrc**: full path of a single movie
 * **logFilePath**: full path of a single movie
 
-## addCFT
+## addCTF
 
 ### Method Signature
 
