@@ -34,9 +34,9 @@ Fields:
 * **proposal**: Proposal type and proposal number of the current experiment. For instance: mx415
 * **sampleAcronym**: Acronym of the sample. 
 * **imageDirectory**: Directory that will identify the gridSquare as a data collection. 
-* **jpeg**: full path of a single movie
-* **mrc**: full path of a single movie
-* **jpeg**: full path of a single movie
+* **mrc**: full path of a micrograph produced by instrument
+* **jpeg**: full path of a thumbnail of the micrograph
+* **xml**: full path of a XML file containing movie metadata
 * **microscopeVoltage**: microscope voltage in kV
 * **sphericalAberration**: spherical aberration in mm
 * **amplitudeContrast**: amplitude contrast
@@ -68,7 +68,7 @@ Fields:
 * **alignedMic_DW**: full path of a MRC file containing micrograph corrected for dose
 * **thumbnail**: full path of a PNG file containing thumbnail of micrograph
 * **globalShifts**: full path of a PNG file containing plots of global shifts
-* **logFilePath**: full path the log file of motion correction
+* **logFilePath**: full path to the log file of motion correction
 
 ## addCTF
 
@@ -100,4 +100,4 @@ Fields:
 * **ccc**: CCC
 * **resolutionLimit**: Resolution limit in Å
 * **EstimatedBfactor**: Estimated Bfactor
-* **logFilePath**: full path of a single movie
+* **logFilePath**: full path to the log file of CTF estimation
