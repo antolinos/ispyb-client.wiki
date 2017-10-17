@@ -80,8 +80,12 @@ public void addCTF(
 			@WebParam(name = "imageDirectory") String imageDirectory,
 			@WebParam(name = "jpeg") String jpeg,
 			@WebParam(name = "mrc") String mrc,
-			@WebParam(name = "outputOne") String outputOne,
-			@WebParam(name = "outputTwo") String outputTwo,
+			@WebParam(name = "defocusU") Float defocusU,
+			@WebParam(name = "defocusV") Float defocusV,
+			@WebParam(name = "angle") Float angle,
+			@WebParam(name = "ccc") Float ccc,
+			@WebParam(name = "resolutionLimit") String resolutionLimit,
+			@WebParam(name = "estimatedBfactor") String estimatedBfactor,
 			@WebParam(name = "logFilePath") String logFilePath
 			)
 ```
@@ -91,6 +95,9 @@ Fields:
 * **imageDirectory**: Directory that will identify the gridSquare as a data collection. 
 * **jpeg**: full path of a single movie
 * **mrc**: full path of a single movie
-* **outputOne**: full path of a single movie
-* **outputTwo**: full path of a single movie
+* **defocusU**: Defocus_U
+* **defocusV**: Defocus_V
+* **ccc**: CCC
+* **resolutionLimit**: Resolution limit in Å
+* **EstimatedBfactor**: Estimated Bfactor
 * **logFilePath**: full path of a single movie
