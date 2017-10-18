@@ -20,13 +20,13 @@ public void addMovie(
 			@WebParam(name = "jpeg") String jpeg,
 			@WebParam(name = "mrc") String mrc,
 			@WebParam(name = "xml") String xml
-			@WebParam(name = "microscopeVoltage") Float microscopeVoltage
-			@WebParam(name = "sphericalAberration") Float sphericalAberration
-			@WebParam(name = "amplitudeContrast") Float amplitudeContrast
-			@WebParam(name = "magnificationRate") Float magnificationRate
-			@WebParam(name = "pixelSize") Float pixelSize
-			@WebParam(name = "noImages") Integer noImages
-			@WebParam(name = "dosePerImage") Float dosePerImage
+			@WebParam(name = "microscopeVoltage") String microscopeVoltage
+			@WebParam(name = "sphericalAberration") String sphericalAberration
+			@WebParam(name = "amplitudeContrast") String amplitudeContrast
+			@WebParam(name = "magnificationRate") String magnificationRate
+			@WebParam(name = "pixelSize") String pixelSize
+			@WebParam(name = "noImages") String noImages
+			@WebParam(name = "dosePerImage") String dosePerImage
 			)
 ```
 
