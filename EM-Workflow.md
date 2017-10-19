@@ -16,15 +16,16 @@ WSDL can be found on **/ispyb/ispyb-ws/ispybWS/ToolsForEMWebService?wsdl**
 public void addMovie(
 			@WebParam(name = "proposal") String proposal,
 			@WebParam(name = "sampleAcronym") String sampleAcronym,
-			@WebParam(name = "imageDirectory") String imageDirectory,
-			@WebParam(name = "jpeg") String jpeg,
-			@WebParam(name = "mrc") String mrc,
-			@WebParam(name = "xml") String xml
-			@WebParam(name = "microscopeVoltage") String microscopeVoltage
+			@WebParam(name = "movieDirectory") String movieDirectory,
+			@WebParam(name = "movieFileName") String movieFileName,
+			@WebParam(name = "thumbnailMicrographFullPath") String thumbnailMicrographFullPath,
+			@WebParam(name = "micrographFullPath") String micrographFullPath,
+			@WebParam(name = "metaDataXml") String metaDataXml
+			@WebParam(name = "voltage") String voltage
 			@WebParam(name = "sphericalAberration") String sphericalAberration
 			@WebParam(name = "amplitudeContrast") String amplitudeContrast
-			@WebParam(name = "magnificationRate") String magnificationRate
-			@WebParam(name = "pixelSize") String pixelSize
+			@WebParam(name = "magnification") String magnification
+			@WebParam(name = "scannedPixelSize") String scannedPixelSize
 			@WebParam(name = "noImages") String noImages
 			@WebParam(name = "dosePerImage") String dosePerImage
 			)
