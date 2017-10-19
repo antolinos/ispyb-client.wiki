@@ -18,9 +18,9 @@ public void addMovie(
 			@WebParam(name = "sampleAcronym") String sampleAcronym,
 			@WebParam(name = "movieDirectory") String movieDirectory,
 			@WebParam(name = "movieFileName") String movieFileName,
-			@WebParam(name = "thumbnailMicrographFullPath") String thumbnailMicrographFullPath,
 			@WebParam(name = "micrographFullPath") String micrographFullPath,
-			@WebParam(name = "metaDataXml") String metaDataXml
+			@WebParam(name = "thumbnailMicrographFullPath") String thumbnailMicrographFullPath,
+			@WebParam(name = "xmlMetaDataFullPath") String xmlMetaDataFullPath
 			@WebParam(name = "voltage") String voltage
 			@WebParam(name = "sphericalAberration") String sphericalAberration
 			@WebParam(name = "amplitudeContrast") String amplitudeContrast
@@ -34,14 +34,16 @@ public void addMovie(
 Fields:
 * **proposal**: Proposal type and proposal number of the current experiment. For instance: mx415
 * **sampleAcronym**: Acronym of the sample. 
-* **imageDirectory**: Directory that will identify the gridSquare as a data collection. 
-* **mrc**: full path of a micrograph produced by instrument
-* **jpeg**: full path of a thumbnail of the micrograph
-* **xml**: full path of a XML file containing movie metadata
-* **microscopeVoltage**: microscope voltage in kV
+* **movieDirectory**: Directory that contains movies and will identify the gridSquare as a data collection. 
+* **movieFileName**: The file name of the movie. 
+* **micrographFullPath**: full path of a micrograph produced by instrument
+* **thumbnailMicrographFullPath**: full path of a thumbnail of the micrograph
+* **xmlMetaDataFullPathl**: full path of a XML file containing movie metadata
+* **voltage**: microscope voltage in kV
 * **sphericalAberration**: spherical aberration in mm
 * **amplitudeContrast**: amplitude contrast
-* **magnificationRate**: magnification rate
+* **magnification**: magnification
+* **scannedPixelSize**: scanned pixel size in microns
 * **noImages**: number of frames in a movie
 * **dosePerImage**: dose per image in e/Å²
 
