@@ -49,6 +49,18 @@ Fields:
 
 ### Method Signature
 
+Proposal by Alex:
+```
+	@WebParam(name = "proposal") String proposal,
+			@WebParam(name = "imageDirectory") String imageDirectory,
+			@WebParam(name = "alignedMicrographFullPath") String alignedMicrographFullPath,
+			@WebParam(name = "correctedDoseMicrographFullPath") String correctedDoseMicrographFullPath,
+			@WebParam(name = "thumbnailMicrographFullPath") String thumbnail,
+			@WebParam(name = "globalShifts") String globalShifts,
+			@WebParam(name = "logFilePath") String logFilePath
+```
+or
+
 ```
 public void addMotionCorrection(
 			@WebParam(name = "proposal") String proposal,
