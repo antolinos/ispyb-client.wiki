@@ -18,7 +18,7 @@ public void addMovie(
 			@WebParam(name = "sampleAcronym") String sampleAcronym,
 			@WebParam(name = "movieDirectory") String movieDirectory,
 			@WebParam(name = "moviePath") String moviePath,
-			@WebParam(name = "movieNumber") String movieNumber,
+			@WebParam(name = "movieNumber") Integer movieNumber,
 			@WebParam(name = "micrographPath") String micrographPath,
 			@WebParam(name = "thumbnailMicrographPath") String thumbnailMicrographPath,
 			@WebParam(name = "xmlMetaDataPath") String xmlMetaDataPath
