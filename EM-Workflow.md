@@ -99,6 +99,7 @@ Fields:
 * **spectraImagePath**: Full path to the MRC file of the spectra image.
 * **defocusU**: Defocus U in Å.
 * **defocusV**: Defocus V in Å.
+* **angle**: angle in degrees.
 * **crossCorrelationCoefficient**: The Cross Correlation Coefficient (CCC).
 * **resolutionLimit**: Resolution limit in Å.
 * **estimatedBfactor**: Estimated B factor in Å².
