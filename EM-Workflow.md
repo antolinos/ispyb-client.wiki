@@ -34,18 +34,18 @@ public void addMovie(
 Fields:
 * **proposal**: Proposal type and proposal number of the current experiment. For instance: mx415
 * **sampleAcronym**: Acronym of the sample. 
-* **movieDirectory**: [DATACOLLECTION] Directory that contains movies and will identify the grid square as a data collection. 
-* **moviePath**: [MOVIE] The full path of the movie. 
-* **micrographPath**: [MOVIE] Full path of a micrograph produced by instrument.
-* **thumbnailMicrographPath**: [MOVIE] Full path of a thumbnail of the micrograph.
-* **xmlMetaDataPath**: [MOVIE] Full path of a XML file containing movie metadata.
-* **voltage**: [MOVIE] Microscope voltage in kV.
-* **sphericalAberration**: [MOVIE]Spherical aberration in mm.
-* **amplitudeContrast**: [MOVIE]Amplitude contrast.
-* **magnification**: [MOVIE]Magnification.
-* **scannedPixelSize**: [MOVIE]scanned pixel size in microns.
-* **noImages**: [MOVIE] Number of frames in a movie.
-* **dosePerImage**: [MOVIE] Dose per image in e/Å².
+* **movieDirectory**: [DATACOLLECTION.movieDirectory] Directory that contains movies and will identify the grid square as a data collection. 
+* **moviePath**: [MOVIE.moviePath] The full path of the movie. 
+* **micrographPath**: [MOVIE.micrographPath] Full path of a micrograph produced by instrument.
+* **thumbnailMicrographPath**: [MOVIE.thumbnailMicrographPath] Full path of a thumbnail of the micrograph.
+* **xmlMetaDataPath**: [MOVIE.xmlMetaDataPath] Full path of a XML file containing movie metadata.
+* **voltage**: [DATACOLLECTION.volatege] Microscope voltage in kV.
+* **sphericalAberration**: [DATACOLLECTION.sphericalAberration]Spherical aberration in mm.
+* **amplitudeContrast**: [DATACOLLECTION.amplitudeContrast]Amplitude contrast.
+* **magnification**: [DATACOLLECTION.magnification]Magnification.
+* **scannedPixelSize**: [DATACOLLECTION.scannedPixelSize]scanned pixel size in microns.
+* **imagesCount**: [MOVIE.framesCount] Number of frames in a movie.
+* **dosePerImage**: [MOVIE.dosePerImage] Dose per image in e/Å².
 
 
 ## addMotionCorrection
