@@ -18,6 +18,7 @@ public void addMovie(
 			@WebParam(name = "sampleAcronym") String sampleAcronym,
 			@WebParam(name = "movieDirectory") String movieDirectory,
 			@WebParam(name = "moviePath") String moviePath,
+			@WebParam(name = "movieNumber") String movieNumber,
 			@WebParam(name = "micrographPath") String micrographPath,
 			@WebParam(name = "thumbnailMicrographPath") String thumbnailMicrographPath,
 			@WebParam(name = "xmlMetaDataPath") String xmlMetaDataPath
@@ -28,6 +29,8 @@ public void addMovie(
 			@WebParam(name = "scannedPixelSize") Float scannedPixelSize
 			@WebParam(name = "imagesCount") Integer imagesCount
 			@WebParam(name = "dosePerImage") Float dosePerImage
+			@WebParam(name = "positionX") Float positionX
+			@WebParam(name = "positionY") Float positionY
 			)
 ```
 
@@ -36,6 +39,7 @@ Fields:
 * **sampleAcronym**: Acronym of the sample. 
 * **movieDirectory**: [DATACOLLECTION.movieDirectory] Directory that contains movies and will identify the grid square as a data collection. 
 * **moviePath**: [MOVIE.moviePath] The full path of the movie. 
+* **movieNumber**: [MOVIE.movieNumber] The unique number of a movie for a grid square. 
 * **micrographPath**: [MOVIE.micrographPath] Full path of a micrograph produced by instrument.
 * **thumbnailMicrographPath**: [MOVIE.thumbnailMicrographPath] Full path of a thumbnail of the micrograph.
 * **xmlMetaDataPath**: [MOVIE.xmlMetaDataPath] Full path of a XML file containing movie metadata.
@@ -46,6 +50,8 @@ Fields:
 * **scannedPixelSize**: [DATACOLLECTION.scannedPixelSize]scanned pixel size in microns.
 * **numberOfImages**: [DATACOLLECTION.numberOfImages] Number of frames in a movie.
 * **dosePerImage**: [MOVIE.dosePerImage] Dose per image in e/Å².
+* **positionX**: [MOVIE.positionX] X position of movie.
+* **positionY**: [MOVIE.positionY] Y position of movie.
 
 
 ## addMotionCorrection
