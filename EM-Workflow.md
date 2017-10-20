@@ -55,7 +55,7 @@ Fields:
 ```
 public void addMotionCorrection(
 			@WebParam(name = "proposal") String proposal,
-			@WebParam(name = "imageDirectory") String imageDirectory,
+			@WebParam(name = "movieDirectory") String movieDirectory,
 			@WebParam(name = "alignedMicrographPath") String alignedMicrographPath,
 			@WebParam(name = "correctedDoseMicrographPath") String correctedDoseMicrographPath,
 			@WebParam(name = "thumbnailMicrographPath") String thumbnailMicrographPath,
