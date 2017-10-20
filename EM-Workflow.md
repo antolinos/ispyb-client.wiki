@@ -34,18 +34,18 @@ public void addMovie(
 Fields:
 * **proposal**: Proposal type and proposal number of the current experiment. For instance: mx415
 * **sampleAcronym**: Acronym of the sample. 
-* **movieDirectory**: Directory that contains movies and will identify the grid square as a data collection. 
-* **movieFileName**: The file name of the movie. 
-* **micrographPath**: Full path of a micrograph produced by instrument.
-* **thumbnailMicrographPath**: Full path of a thumbnail of the micrograph.
-* **xmlMetaDataPath**: Full path of a XML file containing movie metadata.
-* **voltage**: Microscope voltage in kV.
-* **sphericalAberration**: Spherical aberration in mm.
-* **amplitudeContrast**: Amplitude contrast.
-* **magnification**: Magnification.
-* **scannedPixelSize**: scanned pixel size in microns.
-* **noImages**: Number of frames in a movie.
-* **dosePerImage**: Dose per image in e/Å².
+* **movieDirectory**: [DATACOLLECTION] Directory that contains movies and will identify the grid square as a data collection. 
+* **movieFileName**: [MOVIE] The file name of the movie. 
+* **micrographPath**: [MOVIE] Full path of a micrograph produced by instrument.
+* **thumbnailMicrographPath**: [MOVIE] Full path of a thumbnail of the micrograph.
+* **xmlMetaDataPath**: [MOVIE] Full path of a XML file containing movie metadata.
+* **voltage**: [MOVIE] Microscope voltage in kV.
+* **sphericalAberration**: [MOVIE]Spherical aberration in mm.
+* **amplitudeContrast**: [MOVIE]Amplitude contrast.
+* **magnification**: [MOVIE]Magnification.
+* **scannedPixelSize**: [MOVIE]scanned pixel size in microns.
+* **noImages**: [MOVIE] Number of frames in a movie.
+* **dosePerImage**: [MOVIE] Dose per image in e/Å².
 
 
 ## addMotionCorrection
