@@ -17,7 +17,7 @@ public void addMovie(
 			@WebParam(name = "proposal") String proposal,
 			@WebParam(name = "sampleAcronym") String sampleAcronym,
 			@WebParam(name = "movieDirectory") String movieDirectory,
-			@WebParam(name = "movieFileName") String movieFileName,
+			@WebParam(name = "moviePath") String moviePath,
 			@WebParam(name = "micrographPath") String micrographPath,
 			@WebParam(name = "thumbnailMicrographPath") String thumbnailMicrographPath,
 			@WebParam(name = "xmlMetaDataPath") String xmlMetaDataPath
@@ -35,7 +35,7 @@ Fields:
 * **proposal**: Proposal type and proposal number of the current experiment. For instance: mx415
 * **sampleAcronym**: Acronym of the sample. 
 * **movieDirectory**: [DATACOLLECTION] Directory that contains movies and will identify the grid square as a data collection. 
-* **movieFileName**: [MOVIE] The file name of the movie. 
+* **moviePath**: [MOVIE] The full path of the movie. 
 * **micrographPath**: [MOVIE] Full path of a micrograph produced by instrument.
 * **thumbnailMicrographPath**: [MOVIE] Full path of a thumbnail of the micrograph.
 * **xmlMetaDataPath**: [MOVIE] Full path of a XML file containing movie metadata.
