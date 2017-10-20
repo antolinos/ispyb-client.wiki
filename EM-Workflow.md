@@ -100,6 +100,6 @@ Fields:
 * **defocusU**: Defocus U in Å.
 * **defocusV**: Defocus V in Å.
 * **crossCorrelationCoefficient**: The Cross Correlation Coefficient (CCC).
-* **resolutionLimit**: Resolution limit in Å
-* **EstimatedBfactor**: Estimated B factor
+* **resolutionLimit**: Resolution limit in Å.
+* **estimatedBfactor**: Estimated B factor in Å².
 * **logFilePath**: full path to the log file of CTF estimation
