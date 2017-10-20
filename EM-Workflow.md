@@ -80,12 +80,12 @@ Fields:
 public void addCTF(
 			@WebParam(name = "proposal") String proposal,
 			@WebParam(name = "movieDirectory") String movieDirectory,
-			@WebParam(name = "jpeg") String jpeg,
-			@WebParam(name = "mrc") String mrc,
+			@WebParam(name = "spectraImageThumbnailPath") String spectraImageThumbnailPath,
+			@WebParam(name = "spectraImagePath") String spectraImagePath,
 			@WebParam(name = "defocusU") Float defocusU,
 			@WebParam(name = "defocusV") Float defocusV,
 			@WebParam(name = "angle") Float angle,
-			@WebParam(name = "ccc") Float ccc,
+			@WebParam(name = "crossCorrelationCoefficient") Float crossCorrelationCoefficient,
 			@WebParam(name = "resolutionLimit") String resolutionLimit,
 			@WebParam(name = "estimatedBfactor") String estimatedBfactor,
 			@WebParam(name = "logFilePath") String logFilePath
@@ -95,11 +95,11 @@ public void addCTF(
 Fields:
 * **proposal**: Proposal type and proposal number of the current experiment. For instance: mx415
 * **movieDirectory**: Directory that contains movies and will identify the grid square as a data collection.
-* **jpeg**: full path of a single movie
-* **mrc**: full path of a single movie
-* **defocusU**: Defocus_U
-* **defocusV**: Defocus_V
-* **ccc**: CCC
+* **spectraImageThumbnailPath**: Full path of a JPEG thumbnail of the spectra image.
+* **spectraImagePath**: Full path to the MRC file of the spectra image.
+* **defocusU**: Defocus U in Å.
+* **defocusV**: Defocus V in Å.
+* **crossCorrelationCoefficient**: The Cross Correlation Coefficient (CCC).
 * **resolutionLimit**: Resolution limit in Å
-* **EstimatedBfactor**: Estimated Bfactor
+* **EstimatedBfactor**: Estimated B factor
 * **logFilePath**: full path to the log file of CTF estimation
