@@ -18,72 +18,59 @@ public void addMovie(
 			@WebParam(name = "sampleAcronym") String sampleAcronym,
 			@WebParam(name = "movieDirectory") String movieDirectory,
 			@WebParam(name = "movieFileName") String movieFileName,
-			@WebParam(name = "micrographFullPath") String micrographFullPath,
-			@WebParam(name = "thumbnailMicrographFullPath") String thumbnailMicrographFullPath,
-			@WebParam(name = "xmlMetaDataFullPath") String xmlMetaDataFullPath
-			@WebParam(name = "voltage") String voltage
-			@WebParam(name = "sphericalAberration") String sphericalAberration
-			@WebParam(name = "amplitudeContrast") String amplitudeContrast
-			@WebParam(name = "magnification") String magnification
-			@WebParam(name = "scannedPixelSize") String scannedPixelSize
-			@WebParam(name = "noImages") String noImages
-			@WebParam(name = "dosePerImage") String dosePerImage
+			@WebParam(name = "micrographPath") String micrographPath,
+			@WebParam(name = "thumbnailMicrographPath") String thumbnailMicrographPath,
+			@WebParam(name = "xmlMetaDataPath") String xmlMetaDataPath
+			@WebParam(name = "voltage") Float voltage
+			@WebParam(name = "sphericalAberration") Float sphericalAberration
+			@WebParam(name = "amplitudeContrast") Float amplitudeContrast
+			@WebParam(name = "magnification") Float magnification
+			@WebParam(name = "scannedPixelSize") Float scannedPixelSize
+			@WebParam(name = "noImages") Integer noImages
+			@WebParam(name = "dosePerImage") Float dosePerImage
 			)
 ```
 
 Fields:
 * **proposal**: Proposal type and proposal number of the current experiment. For instance: mx415
 * **sampleAcronym**: Acronym of the sample. 
-* **movieDirectory**: Directory that contains movies and will identify the gridSquare as a data collection. 
+* **movieDirectory**: Directory that contains movies and will identify the grid square as a data collection. 
 * **movieFileName**: The file name of the movie. 
-* **micrographFullPath**: full path of a micrograph produced by instrument
-* **thumbnailMicrographFullPath**: full path of a thumbnail of the micrograph
-* **xmlMetaDataFullPathl**: full path of a XML file containing movie metadata
-* **voltage**: microscope voltage in kV
-* **sphericalAberration**: spherical aberration in mm
-* **amplitudeContrast**: amplitude contrast
-* **magnification**: magnification
-* **scannedPixelSize**: scanned pixel size in microns
-* **noImages**: number of frames in a movie
-* **dosePerImage**: dose per image in e/Å²
+* **micrographPath**: Full path of a micrograph produced by instrument.
+* **thumbnailMicrographPath**: Full path of a thumbnail of the micrograph.
+* **xmlMetaDataPath**: Full path of a XML file containing movie metadata.
+* **voltage**: Microscope voltage in kV.
+* **sphericalAberration**: Spherical aberration in mm.
+* **amplitudeContrast**: Amplitude contrast.
+* **magnification**: Magnification.
+* **scannedPixelSize**: scanned pixel size in microns.
+* **noImages**: Number of frames in a movie.
+* **dosePerImage**: Dose per image in e/Å².
 
 
 ## addMotionCorrection
 
 ### Method Signature
 
-Proposal by Alex:
-```
-	@WebParam(name = "proposal") String proposal,
-			@WebParam(name = "imageDirectory") String imageDirectory,
-			@WebParam(name = "alignedMicrographFullPath") String alignedMicrographFullPath,
-			@WebParam(name = "correctedDoseMicrographFullPath") String correctedDoseMicrographFullPath,
-			@WebParam(name = "thumbnailMicrographFullPath") String thumbnail,
-			@WebParam(name = "globalShifts") String globalShifts,
-			@WebParam(name = "logFilePath") String logFilePath
-```
-or
-
 ```
 public void addMotionCorrection(
 			@WebParam(name = "proposal") String proposal,
 			@WebParam(name = "imageDirectory") String imageDirectory,
-			@WebParam(name = "alignedMic") String alignedMic,
-			@WebParam(name = "alignedMic_DW") String alignedMic_DW,
-			@WebParam(name = "thumbnail") String thumbnail,
-			@WebParam(name = "globalShifts") String globalShifts,
-			@WebParam(name = "logFilePath") String logFilePath
-			)
+			@WebParam(name = "alignedMicrographPath") String alignedMicrographPath,
+			@WebParam(name = "correctedDoseMicrographPath") String correctedDoseMicrographPath,
+			@WebParam(name = "thumbnailMicrographPath") String thumbnailMicrographPath,
+			@WebParam(name = "globalShiftsPlotPath") String globalShiftsPlotPath,
+			@WebParam(name = "logFilePath") String logFilePath			)
 ```
 
 Fields:
 * **proposal**: Proposal type and proposal number of the current experiment. For instance: mx415
-* **imageDirectory**: Directory that will identify the gridSquare as a data collection. 
-* **alignedMic**: full path of a MRC file containing micrograph
-* **alignedMic_DW**: full path of a MRC file containing micrograph corrected for dose
-* **thumbnail**: full path of a PNG file containing thumbnail of micrograph
-* **globalShifts**: full path of a PNG file containing plots of global shifts
-* **logFilePath**: full path to the log file of motion correction
+* **movieDirectory**: Directory that contains movies and will identify the grid square as a data collection.
+* **alignedMicrographPath**: Full path of a MRC file containing the micrograph.
+* **correctedDoseMicrographPath**: Full path of a MRC file containing the micrograph corrected for dose.
+* **thumbnailMicrographPath**: Full path of a PNG file containing thumbnail of micrograph.
+* **globalShiftsPlotPath**: Full path of a PNG file containing plots of global shifts.
+* **logFilePath**: Full path to the log file of motion correction.
 
 ## addCTF
 
@@ -92,7 +79,7 @@ Fields:
 ```
 public void addCTF(
 			@WebParam(name = "proposal") String proposal,
-			@WebParam(name = "imageDirectory") String imageDirectory,
+			@WebParam(name = "movieDirectory") String movieDirectory,
 			@WebParam(name = "jpeg") String jpeg,
 			@WebParam(name = "mrc") String mrc,
 			@WebParam(name = "defocusU") Float defocusU,
@@ -107,7 +94,7 @@ public void addCTF(
 
 Fields:
 * **proposal**: Proposal type and proposal number of the current experiment. For instance: mx415
-* **imageDirectory**: Directory that will identify the gridSquare as a data collection. 
+* **movieDirectory**: Directory that contains movies and will identify the grid square as a data collection.
 * **jpeg**: full path of a single movie
 * **mrc**: full path of a single movie
 * **defocusU**: Defocus_U
