@@ -26,7 +26,7 @@ public void addMovie(
 			@WebParam(name = "amplitudeContrast") Float amplitudeContrast
 			@WebParam(name = "magnification") Float magnification
 			@WebParam(name = "scannedPixelSize") Float scannedPixelSize
-			@WebParam(name = "noImages") Integer noImages
+			@WebParam(name = "imagesCount") Integer imagesCount
 			@WebParam(name = "dosePerImage") Float dosePerImage
 			)
 ```
@@ -44,7 +44,7 @@ Fields:
 * **amplitudeContrast**: [DATACOLLECTION.amplitudeContrast]Amplitude contrast.
 * **magnification**: [DATACOLLECTION.magnification]Magnification.
 * **scannedPixelSize**: [DATACOLLECTION.scannedPixelSize]scanned pixel size in microns.
-* **imagesCount**: [MOVIE.framesCount] Number of frames in a movie.
+* **numberOfImages**: [DATACOLLECTION.numberOfImages] Number of frames in a movie.
 * **dosePerImage**: [MOVIE.dosePerImage] Dose per image in e/Å².
 
 
