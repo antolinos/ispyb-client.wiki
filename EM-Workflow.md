@@ -30,7 +30,8 @@ public void addMovie(
 			@WebParam(name = "imagesCount") Integer imagesCount
 			@WebParam(name = "dosePerImage") Float dosePerImage
 			@WebParam(name = "positionX") Float positionX
-			@WebParam(name = "positionY") Float positionY
+			@WebParam(name = "positionY") Float positionY,
+                        @WebParam(name = "beamlineName") String beamlineName
 			)
 ```
 
@@ -52,7 +53,7 @@ Fields:
 * **dosePerImage**: [MOVIE.dosePerImage] Dose per image in e/Å².
 * **positionX**: [MOVIE.positionX] X position of movie.
 * **positionY**: [MOVIE.positionY] Y position of movie.
-
+* **beamlineName**
 
 ## addMotionCorrection
 
