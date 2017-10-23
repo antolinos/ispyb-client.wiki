@@ -94,8 +94,8 @@ Fields:
 public void addCTF(
 			@WebParam(name = "proposal") String proposal,
 			@WebParam(name = "moviePath") String moviePath,
-			@WebParam(name = "spectraImageThumbnailPath") String spectraImageThumbnailPath,
-			@WebParam(name = "spectraImagePath") String spectraImagePath,
+			@WebParam(name = "spectraImageThumbnailFullPath") String spectraImageThumbnailFullPath,
+			@WebParam(name = "spectraImageFullPath") String spectraImageFullPath,
 			@WebParam(name = "defocusU") Float defocusU,
 			@WebParam(name = "defocusV") Float defocusV,
 			@WebParam(name = "angle") Float angle,
@@ -109,8 +109,8 @@ public void addCTF(
 Fields:
 * **proposal**: Proposal type and proposal number of the current experiment. For instance: mx415
 * **movieFullPath**: [MOVIE.movieFullPath] The full path of the movie. 
-* **spectraImageThumbnailPath**: Full path of a JPEG thumbnail of the spectra image.
-* **spectraImagePath**: Full path to the MRC file of the spectra image.
+* **spectraImageThumbnailFullPath**: Full path of a JPEG thumbnail of the spectra image.
+* **spectraImageFullPath**: Full path to the MRC file of the spectra image.
 * **defocusU**: Defocus U in Å.
 * **defocusV**: Defocus V in Å.
 * **angle**: angle in degrees.
