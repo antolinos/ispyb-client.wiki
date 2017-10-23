@@ -93,7 +93,7 @@ Fields:
 ```
 public void addCTF(
 			@WebParam(name = "proposal") String proposal,
-			@WebParam(name = "moviePath") String moviePath,
+			@WebParam(name = "movieFullPath") String movieFullPath,
 			@WebParam(name = "spectraImageThumbnailFullPath") String spectraImageThumbnailFullPath,
 			@WebParam(name = "spectraImageFullPath") String spectraImageFullPath,
 			@WebParam(name = "defocusU") Float defocusU,
