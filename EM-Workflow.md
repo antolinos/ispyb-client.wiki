@@ -17,7 +17,7 @@ public void addMovie(
 			@WebParam(name = "proposal") String proposal,
 			@WebParam(name = "sampleAcronym") String sampleAcronym,
 			@WebParam(name = "movieDirectory") String movieDirectory,
-			@WebParam(name = "moviePath") String moviePath,
+			@WebParam(name = "movieFullPath") String movieFullPath,
 			@WebParam(name = "movieNumber") Integer movieNumber,
 			@WebParam(name = "micrographFullPath") String micrographFullPath,
 			@WebParam(name = "micrographSnapshotFullPath") String micrographSnapshotFullPath,
@@ -38,7 +38,7 @@ Fields:
 * **proposal**: Proposal type and proposal number of the current experiment. For instance: mx415
 * **sampleAcronym**: Acronym of the sample. 
 * **movieDirectory**: [DATACOLLECTION.movieDirectory] Directory that contains movies and will identify the grid square as a data collection. 
-* **moviePath**: [MOVIE.moviePath] The full path of the movie. 
+* **movieFullPath**: [MOVIE.movieFullPath] The full path of the movie. 
 * **movieNumber**: [MOVIE.movieNumber] The unique number of a movie for a grid square. 
 * **micrographFullPath**: [MOVIE.micrographFullPath] Full path of a micrograph produced by instrument.
 * **micrographSnapshotFullPath**: [MOVIE.micrographSnapshotFullPath] Full path of a snapshot of the micrograph.
@@ -61,7 +61,7 @@ Fields:
 ```
 public void addMotionCorrection(
 			@WebParam(name = "proposal") String proposal,
-			@WebParam(name = "moviePath") String moviePath,
+			@WebParam(name = "movieFullPath") String movieFullPath,
 			@WebParam(name = "micrographFullPath") String micrographFullPath,
 			@WebParam(name = "correctedDoseMicrographFullPath") String correctedDoseMicrographFullPath,
 			@WebParam(name = "micrographSnapshotFullPath") String micrographSnapshotFullPath,
@@ -100,7 +100,7 @@ public void addCTF(
 
 Fields:
 * **proposal**: Proposal type and proposal number of the current experiment. For instance: mx415
-* **movieDirectory**: Directory that contains movies and will identify the grid square as a data collection.
+* **movieFullPath**: [MOVIE.movieFullPath] The full path of the movie. 
 * **spectraImageThumbnailPath**: Full path of a JPEG thumbnail of the spectra image.
 * **spectraImagePath**: Full path to the MRC file of the spectra image.
 * **defocusU**: Defocus U in Å.
