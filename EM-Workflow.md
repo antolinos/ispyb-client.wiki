@@ -31,7 +31,8 @@ public void addMovie(
 			@WebParam(name = "dosePerImage") Float dosePerImage
 			@WebParam(name = "positionX") Float positionX
 			@WebParam(name = "positionY") Float positionY,
-                        @WebParam(name = "beamlineName") String beamlineName
+                        @WebParam(name = "beamlineName") String beamlineName,
+			@WebParam(name = "startTime") DateTime startTime
 			)
 ```
 
