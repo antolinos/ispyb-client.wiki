@@ -64,10 +64,16 @@ Fields:
 public void addMotionCorrection(
 			@WebParam(name = "proposal") String proposal,
 			@WebParam(name = "movieFullPath") String movieFullPath,
+			@WebParam(name = "firstFrame") String firstFrame,
+			@WebParam(name = "lastFrame") String lastFrame,
+			@WebParam(name = "dosePerFrame") String dosePerFrame,
+			@WebParam(name = "doseWeight") String doseWeight,
+			@WebParam(name = "totalMotion") String totalMotion,
+			@WebParam(name = "averageMotionPerFrame") String averageMotionPerFrame,
+			@WebParam(name = "drifPlotFullPath") String drifPlotFullPath,
 			@WebParam(name = "micrographFullPath") String micrographFullPath,
-			@WebParam(name = "correctedDoseMicrographFullPath") String correctedDoseMicrographFullPath,
 			@WebParam(name = "micrographSnapshotFullPath") String micrographSnapshotFullPath,
-			@WebParam(name = "driftPlotFullPath") String driftPlotFullPath,
+			@WebParam(name = "correctedDoseMicrographFullPath") String correctedDoseMicrographFullPath,
 			@WebParam(name = "logFileFullPath") String logFileFullPath			)
 ```
 
