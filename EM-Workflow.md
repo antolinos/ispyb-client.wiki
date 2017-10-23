@@ -19,9 +19,9 @@ public void addMovie(
 			@WebParam(name = "movieDirectory") String movieDirectory,
 			@WebParam(name = "moviePath") String moviePath,
 			@WebParam(name = "movieNumber") Integer movieNumber,
-			@WebParam(name = "micrographPath") String micrographPath,
-			@WebParam(name = "thumbnailMicrographPath") String thumbnailMicrographPath,
-			@WebParam(name = "xmlMetaDataPath") String xmlMetaDataPath
+			@WebParam(name = "micrographFullPath") String micrographFullPath,
+			@WebParam(name = "micrographSnapshotFullPath") String micrographSnapshotFullPath,
+			@WebParam(name = "xmlMetaDataFullPath") String xmlMetaDataFullPath
 			@WebParam(name = "voltage") Float voltage
 			@WebParam(name = "sphericalAberration") Float sphericalAberration
 			@WebParam(name = "amplitudeContrast") Float amplitudeContrast
@@ -40,9 +40,9 @@ Fields:
 * **movieDirectory**: [DATACOLLECTION.movieDirectory] Directory that contains movies and will identify the grid square as a data collection. 
 * **moviePath**: [MOVIE.moviePath] The full path of the movie. 
 * **movieNumber**: [MOVIE.movieNumber] The unique number of a movie for a grid square. 
-* **micrographPath**: [MOVIE.micrographPath] Full path of a micrograph produced by instrument.
-* **thumbnailMicrographPath**: [MOVIE.thumbnailMicrographPath] Full path of a thumbnail of the micrograph.
-* **xmlMetaDataPath**: [MOVIE.xmlMetaDataPath] Full path of a XML file containing movie metadata.
+* **micrographFullPath**: [MOVIE.micrographFullPath] Full path of a micrograph produced by instrument.
+* **micrographSnapshotFullPath**: [MOVIE.micrographSnapshotFullPath] Full path of a snapshot of the micrograph.
+* **xmlMetaDataFullPath**: [MOVIE.xmlMetaDataFullPath] Full path of a XML file containing movie metadata.
 * **voltage**: [DATACOLLECTION.volatege] Microscope voltage in kV.
 * **sphericalAberration**: [DATACOLLECTION.sphericalAberration]Spherical aberration in mm.
 * **amplitudeContrast**: [DATACOLLECTION.amplitudeContrast]Amplitude contrast.
@@ -61,22 +61,22 @@ Fields:
 ```
 public void addMotionCorrection(
 			@WebParam(name = "proposal") String proposal,
-			@WebParam(name = "movieDirectory") String movieDirectory,
-			@WebParam(name = "alignedMicrographPath") String alignedMicrographPath,
-			@WebParam(name = "correctedDoseMicrographPath") String correctedDoseMicrographPath,
-			@WebParam(name = "thumbnailMicrographPath") String thumbnailMicrographPath,
-			@WebParam(name = "globalShiftsPlotPath") String globalShiftsPlotPath,
-			@WebParam(name = "logFilePath") String logFilePath			)
+			@WebParam(name = "moviePath") String moviePath,
+			@WebParam(name = "micrographFullPath") String micrographFullPath,
+			@WebParam(name = "correctedDoseMicrographFullPath") String correctedDoseMicrographFullPath,
+			@WebParam(name = "micrographSnapshotFullPath") String micrographSnapshotFullPath,
+			@WebParam(name = "driftPlotFullPath") String driftPlotFullPath,
+			@WebParam(name = "logFileFullPath") String logFileFullPath			)
 ```
 
 Fields:
 * **proposal**: Proposal type and proposal number of the current experiment. For instance: mx415
 * **movieDirectory**: Directory that contains movies and will identify the grid square as a data collection.
-* **alignedMicrographPath**: Full path of a MRC file containing the micrograph.
-* **correctedDoseMicrographPath**: Full path of a MRC file containing the micrograph corrected for dose.
-* **thumbnailMicrographPath**: Full path of a PNG file containing thumbnail of micrograph.
-* **globalShiftsPlotPath**: Full path of a PNG file containing plots of global shifts.
-* **logFilePath**: Full path to the log file of motion correction.
+* **micrographFullPath**: Full path of a MRC file containing the micrograph.
+* **correctedDoseMicrographFullPath**: Full path of a MRC file containing the micrograph corrected for dose.
+* **micrographSnapshotFullPath**: Full path of a PNG file containing snapshot of micrograph.
+* **driftPlotFullPath**: Full path of a PNG file containing plots of global shifts.
+* **logFileFullPath**: Full path to the log file of motion correction.
 
 ## addCTF
 
