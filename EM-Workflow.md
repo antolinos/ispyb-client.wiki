@@ -13,27 +13,25 @@ WSDL can be found on **/ispyb/ispyb-ws/ispybWS/ToolsForEMWebService?wsdl**
 ### Method Signature
 
 ```
-public void addMovie(
-			@WebParam(name = "proposal") String proposal,
+@WebParam(name = "proposal") String proposal,
 			@WebParam(name = "sampleAcronym") String sampleAcronym,
 			@WebParam(name = "movieDirectory") String movieDirectory,
 			@WebParam(name = "movieFullPath") String movieFullPath,
-			@WebParam(name = "movieNumber") Integer movieNumber,
+			@WebParam(name = "movieNumber") String movieNumber,
 			@WebParam(name = "micrographFullPath") String micrographFullPath,
 			@WebParam(name = "micrographSnapshotFullPath") String micrographSnapshotFullPath,
-			@WebParam(name = "xmlMetaDataFullPath") String xmlMetaDataFullPath
-			@WebParam(name = "voltage") Float voltage
-			@WebParam(name = "sphericalAberration") Float sphericalAberration
-			@WebParam(name = "amplitudeContrast") Float amplitudeContrast
-			@WebParam(name = "magnification") Float magnification
-			@WebParam(name = "pixelSizeOnImage") Float pixelSizeOnImage
-			@WebParam(name = "imagesCount") Integer imagesCount
-			@WebParam(name = "dosePerImage") Float dosePerImage
-			@WebParam(name = "positionX") Float positionX
-			@WebParam(name = "positionY") Float positionY,
-                        @WebParam(name = "beamlineName") String beamlineName,
-			@WebParam(name = "startTime") DateTime startTime
-			)
+			@WebParam(name = "xmlMetaDataFullPath") String xmlMetaDataFullPath,
+			@WebParam(name = "voltage") String voltage,
+			@WebParam(name = "sphericalAberration") String sphericalAberration,
+			@WebParam(name = "amplitudeContrast") String amplitudeContrast,
+			@WebParam(name = "magnification") String magnification,
+			@WebParam(name = "scannedPixelSize") String scannedPixelSize,
+			@WebParam(name = "imagesCount") String imagesCount,
+			@WebParam(name = "dosePerImage") String dosePerImage,
+			@WebParam(name = "positionX") String positionX,
+			@WebParam(name = "positionY") String positionY,
+			@WebParam(name = "beamlineName") String beamlineName,
+			@WebParam(name = "gridSquareSnapshotFullPath") String gridSquareSnapshotFullPath
 ```
 
 Fields:
