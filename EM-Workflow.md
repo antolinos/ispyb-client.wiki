@@ -14,6 +14,7 @@ WSDL can be found on **/ispyb/ispyb-ws/ispybWS/ToolsForEMWebService?wsdl**
 
 ```
 @WebParam(name = "proposal") String proposal,
+                        @WebParam(name = "proteinAcronym") String proteinAcronym,
 			@WebParam(name = "sampleAcronym") String sampleAcronym,
 			@WebParam(name = "movieDirectory") String movieDirectory,
 			@WebParam(name = "movieFullPath") String movieFullPath,
