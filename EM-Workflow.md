@@ -32,7 +32,8 @@ WSDL can be found on **/ispyb/ispyb-ws/ispybWS/ToolsForEMWebService?wsdl**
 			@WebParam(name = "positionX") String positionX,
 			@WebParam(name = "positionY") String positionY,
 			@WebParam(name = "beamlineName") String beamlineName,
-			@WebParam(name = "gridSquareSnapshotFullPath") String gridSquareSnapshotFullPath
+			@WebParam(name = "gridSquareSnapshotFullPath") String gridSquareSnapshotFullPath,
+                        @WebParam(name = "startTime") String stringStartTime
 ```
 
 Fields:
@@ -54,6 +55,7 @@ Fields:
 * **positionX**: [MOVIE.positionX] X position of movie.
 * **positionY**: [MOVIE.positionY] Y position of movie.
 * **beamlineName**
+* **startTime** SimpleDateFormat dt = new SimpleDateFormat("yyyyy-mm-dd hh:mm:ss");
 
 ## addMotionCorrection
 
